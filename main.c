@@ -2,6 +2,8 @@
 
 int main() {
   int i = 60;
-  printf("Hello World%d", i);
+  for (i = 0; i < 60; i++) {
+    printf("Hello World%d", i);
+  }
   return 0;
 }
